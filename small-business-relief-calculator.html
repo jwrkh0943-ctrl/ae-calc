@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UAE Small Business Relief calculator: SBR vs 9% corporate tax (2026–2029)</title>
+<meta name="description" content="Check whether your UAE company can elect Small Business Relief on revenue of AED 3 million or less, what 9% would cost instead, and whether the loss trap says do not elect. Extended to tax periods ending 31 December 2029.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html">
+<link rel="alternate" hreflang="en" href="https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html">
+<link rel="alternate" hreflang="ar" href="https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator-ar.html">
+<link rel="alternate" hreflang="x-default" href="https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#0a5c4a">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ghaf Tax Lab">
+<meta property="og:title" content="Should you elect UAE Small Business Relief? SBR vs 9% calculator">
+<meta property="og:description" content="Revenue of AED 3 million or less in every period buys a 0% corporate tax bill until 2029 — unless a loss, an asset sale or a free zone de minimis breach makes electing the expensive choice.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html">
+<meta property="og:locale" content="en_AE">
+<meta property="og:locale:alternate" content="ar_AE">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a5c4a'/%3E%3Ctext x='32' y='45' font-size='28' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EAE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"UAE Small Business Relief vs 9% corporate tax calculator",
+  "url":"https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Any browser",
+  "inLanguage":["en","ar"],
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"AED"},
+  "description":"Works out whether a UAE resident person can elect Small Business Relief on revenue of AED 3,000,000 or less, the corporate tax payable under the standard rates instead, the value of a tax loss thrown away by electing, and the free zone de minimis position of a Qualifying Free Zone Person.",
+  "featureList":[
+    "SBR eligibility across six conditions, including the cumulative revenue test and the extension to 31 December 2029",
+    "Tax with SBR against tax at 0% up to AED 375,000 and 9% above, including the 75% loss-relief cap",
+    "Loss-year trap: the tax value of a loss forfeited by electing",
+    "Net interest expenditure forfeited in an SBR period",
+    "QFZP de minimis test at the lower of 5% of revenue and AED 5,000,000, with the five-period consequence",
+    "Natural person turnover threshold of AED 1,000,000"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Ghaf Tax Lab","item":"https://jwrkh0943-ctrl.github.io/ae-calc/"},
+    {"@type":"ListItem","position":2,"name":"Small Business Relief calculator","item":"https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Is Small Business Relief still available in 2026?","acceptedAnswer":{"@type":"Answer","text":"Yes, and for three years longer than most guides say. Ministerial Decision No. 131 of 2026, issued on 29 July 2026, replaced clause 2 of Article 2 of Ministerial Decision No. 73 of 2023 so that the AED 3,000,000 revenue threshold applies to tax periods ending on or before 31 December 2029. The Ministry of Finance announced the extension on 7 August 2026. The FTA's own Small Business Relief guide is dated August 2023 and still shows the old 2026 cut-off."}},
+    {"@type":"Question","name":"What is the revenue test for Small Business Relief?","acceptedAnswer":{"@type":"Answer","text":"Revenue must be AED 3,000,000 or less in the tax period and in every earlier tax period since 1 June 2023. Revenue is the gross amount of income under the accounting standards used, measured at arm's length, not profit. It includes one-off receipts such as the proceeds of selling an asset. The test is one-way: once revenue exceeds AED 3,000,000 in any period, the relief cannot be elected for that period or any later one, even if revenue falls back below the line."}},
+    {"@type":"Question","name":"Who cannot elect Small Business Relief?","acceptedAnswer":{"@type":"Answer","text":"A Qualifying Free Zone Person cannot elect it, because it already pays 0% on its qualifying income. Nor can a constituent company of a multinational enterprise group whose consolidated group revenue exceeds AED 3.15 billion and that files a country-by-country report. For those entities the standard rates, or the 15% domestic minimum top-up tax, apply instead."}},
+    {"@type":"Question","name":"What does electing Small Business Relief give up?","acceptedAnswer":{"@type":"Answer","text":"In an election period the taxable person is treated as having no taxable income, and the other exemptions, reliefs and deductions do not apply. A tax loss incurred in that period cannot be carried forward, and net interest expenditure of that period cannot be carried forward either. Losses and interest from earlier periods in which the relief was not elected remain available in later periods in which it is not elected."}},
+    {"@type":"Question","name":"Should a loss-making company elect Small Business Relief?","acceptedAnswer":{"@type":"Answer","text":"Usually not. A loss year already pays no corporate tax, so electing saves nothing in cash, while the loss disappears: it is not declared and cannot offset future taxable income. A loss is worth up to 9% of its amount in tax, subject to the cap that brought-forward losses can offset at most 75% of a period's taxable income before relief. Elect in profitable periods inside the threshold and file the standard return in loss years."}},
+    {"@type":"Question","name":"How much corporate tax does a UAE company pay above AED 3 million of revenue?","acceptedAnswer":{"@type":"Answer","text":"The standard rates apply: 0% on taxable income up to AED 375,000 and 9% on the part above it, after deducting brought-forward tax losses (capped at 75% of taxable income before relief). A company with AED 1,000,000 of taxable income pays 9% of AED 625,000, which is AED 56,250."}},
+    {"@type":"Question","name":"Does a natural person in the UAE have to pay corporate tax?","acceptedAnswer":{"@type":"Answer","text":"Only on business income, and only where total turnover from business or business activities in the UAE exceeds AED 1,000,000 in a Gregorian calendar year. Wages, personal investment income and real estate investment income are outside corporate tax and are not counted in that threshold. A natural person with turnover above AED 1,000,000 but not above AED 3,000,000 may elect Small Business Relief."}},
+    {"@type":"Question","name":"What is the de minimis rule for a Qualifying Free Zone Person?","acceptedAnswer":{"@type":"Answer","text":"Non-qualifying revenue must not exceed the lower of 5% of total revenue and AED 5,000,000 in the tax period. Below AED 100,000,000 of revenue the 5% arm is always the lower one. Non-qualifying revenue is revenue from excluded activities, from activities that are not qualifying activities where the other party is not a free zone person, and from transactions with a free zone person that is not the beneficial recipient. Failing the test, or electing out under Article 19, means the entity is not a QFZP from the beginning of that period and for the following four."}},
+    {"@type":"Question","name":"What tax does a QFZP pay on non-qualifying income?","acceptedAnswer":{"@type":"Answer","text":"9% from the first dirham. A Qualifying Free Zone Person pays 0% on qualifying income and 9% on taxable income that is not qualifying income, and it does not get the AED 375,000 band that applies under the standard rates. When it loses QFZP status, the whole taxable income is taxed under the standard rates for five periods: 0% up to AED 375,000 and 9% above."}},
+    {"@type":"Question","name":"When is the UAE corporate tax return due, and when is the SBR election made?","acceptedAnswer":{"@type":"Answer","text":"Within nine months of the end of the tax period. The Small Business Relief election is made inside the corporate tax return for each period, so a calendar-year company elects for 2026 by 30 September 2027. A return filed without the election cannot be reopened to add it later, which makes the checkbox a decision rather than a formality."}},
+    {"@type":"Question","name":"Does the 15% domestic minimum top-up tax affect small UAE companies?","acceptedAnswer":{"@type":"Answer","text":"No. The UAE domestic minimum top-up tax applies to constituent entities of multinational enterprise groups with annual consolidated revenue of EUR 750 million or more, for financial years beginning on or after 1 January 2025. A UAE-only group is outside it whatever its size, and a company below that group revenue threshold stays on the 0% and 9% rates."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#calc">Skip to the calculator</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">AE</span><span>Ghaf Tax Lab</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="small-business-relief-calculator.html" aria-current="page"><span class="nav-long">SBR calculator</span><span class="nav-tiny">SBR</span></a>
+      <a href="#freezone"><span class="nav-long">Free zone</span><span class="nav-tiny">FZ</span></a>
+      <a href="#faq">FAQ</a>
+      <span class="lang-switch" role="group" aria-label="Language"><a href="small-business-relief-calculator.html" aria-current="true" hreflang="en">EN</a><a href="small-business-relief-calculator-ar.html" hreflang="ar" lang="ar">العربية</a></span>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <section class="hero">
+    <span class="eyebrow"><span class="dot"></span>Updated 3 December 2026 · SBR now runs to 31 December 2029</span>
+    <h1>UAE corporate tax: should you elect Small Business Relief?</h1>
+    <p class="lede">Revenue of <b>AED 3,000,000 or less</b> in this period and every earlier one buys a nil taxable income — and a corporate tax bill of zero — for tax periods ending on or before <b>31 December 2029</b>. Above the line, the standard rates apply: 0% on the first AED 375,000 of taxable income and 9% above it. This calculator prices both routes, and tells you the years when electing costs more than it saves.</p>
+    <div class="hero-meta">
+      <span>Ministerial Decision 73 of 2023 · MD 131 of 2026</span>
+      <span>Federal Decree-Law 47 of 2022</span>
+      <span>Free zone de minimis included</span>
+      <span>Free, no sign-up, nothing leaves your browser</span>
+    </div>
+  </section>
+
+  <section class="answer" aria-label="Short answer">
+    <div class="txt">
+      <b>Short answer.</b> If revenue is AED 3,000,000 or less this period and in every earlier period, you are not a Qualifying Free Zone Person and you are not part of a large multinational group, electing Small Business Relief makes the corporate tax <b>AED 0</b>. The relief was extended from 2026 to <b>31 December 2029</b> in July 2026, so a calendar-year company still has the 2026, 2027, 2028 and 2029 periods. If revenue crossed AED 3,000,000 in any earlier period, the door is shut for good — and if this year is a loss, electing throws the loss away.
+    </div>
+  </section>
+
+  <section class="section" id="calc">
+    <h2>Run your numbers</h2>
+    <p class="sub">Six inputs are enough. The free zone and carry-forward fields open as you need them.</p>
+
+    <div class="calc-wrap">
+      <form class="card calc-card" id="form" autocomplete="off">
+        <h2 style="font-size:15px">Your position</h2>
+        <p class="calc-sub">Amounts in UAE dirhams (AED).</p>
+
+        <div class="field">
+          <label for="entity">Entity type</label>
+          <div class="input-row">
+            <select id="entity" name="entity">
+              <option value="mainland">Mainland company</option>
+              <option value="fznon">Free zone company — not a QFZP</option>
+              <option value="fzqfzp">Free zone company — QFZP (0% regime)</option>
+              <option value="natural">Natural person / sole proprietor</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="periodEnd">Tax period ends</label>
+          <div class="input-row"><input type="date" id="periodEnd" name="periodEnd" value="2026-12-31"></div>
+          <p class="field-note">The relief covers periods ending on or before 31 December 2029.</p>
+        </div>
+
+        <div class="field">
+          <label for="revenue">Annual revenue <span class="hint">gross income, not profit</span></label>
+          <div class="input-row"><input type="number" id="revenue" name="revenue" value="2400000" min="0" step="1000" inputmode="numeric"><span class="unit">AED</span></div>
+          <div class="chips" id="revChips">
+            <button type="button" class="chip" data-rev="2400000">2.4m</button>
+            <button type="button" class="chip" data-rev="2950000">2.95m</button>
+            <button type="button" class="chip" data-rev="3200000">3.2m</button>
+            <button type="button" class="chip" data-rev="8000000">8m</button>
+          </div>
+          <p class="field-note">Count asset sale proceeds and every activity of the same person. Splitting a business to stay under the line is caught by the anti-abuse rule.</p>
+        </div>
+
+        <div class="field">
+          <label for="priorAbove">Revenue above AED 3m in any earlier period?</label>
+          <div class="input-row">
+            <select id="priorAbove" name="priorAbove">
+              <option value="no">No — every earlier period was 3m or less</option>
+              <option value="first">This is my first tax period</option>
+              <option value="yes">Yes — one earlier period was above 3m</option>
+            </select>
+          </div>
+          <p class="field-note">Measured from the first tax period beginning on or after 1 June 2023.</p>
+        </div>
+
+        <div class="field">
+          <label for="ti">Taxable income <span class="hint">negative for a loss</span></label>
+          <div class="input-row"><input type="number" id="ti" name="ti" value="610000" step="1000" inputmode="numeric"><span class="unit">AED</span></div>
+        </div>
+
+        <div class="field">
+          <label for="lossBf">Tax loss brought forward</label>
+          <div class="input-row"><input type="number" id="lossBf" name="lossBf" value="0" min="0" step="1000" inputmode="numeric"><span class="unit">AED</span></div>
+          <p class="field-note">Usable against at most 75% of this period's taxable income.</p>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" id="mne" name="mne">
+          <span>Member of a multinational group above AED 3.15bn<small>Consolidated group revenue over EUR 750m — SBR is closed and the 15% top-up tax may apply.</small></span>
+        </label>
+
+        <details class="adv">
+          <summary>Carry-forwards and next year</summary>
+          <div class="field">
+            <label for="interestCf">Net interest expenditure to carry forward</label>
+            <div class="input-row"><input type="number" id="interestCf" name="interestCf" value="0" min="0" step="1000" inputmode="numeric"><span class="unit">AED</span></div>
+            <p class="field-note">The part above the 30% EBITDA limit that would otherwise carry forward. An SBR election forfeits it.</p>
+          </div>
+          <div class="field">
+            <label for="futureTi">Expected taxable income next period</label>
+            <div class="input-row"><input type="number" id="futureTi" name="futureTi" value="" min="0" step="1000" inputmode="numeric" placeholder="optional"><span class="unit">AED</span></div>
+            <p class="field-note">Used to price a loss you would forfeit by electing.</p>
+          </div>
+        </details>
+
+        <div id="qfzpBlock" hidden style="border-top:1px dashed var(--line);margin-top:14px;padding-top:14px">
+          <h2 style="font-size:15px">Free zone de minimis</h2>
+          <div class="field" style="margin-top:10px">
+            <label for="nonQualRevenue">Non-qualifying revenue this period</label>
+            <div class="input-row"><input type="number" id="nonQualRevenue" name="nonQualRevenue" value="0" min="0" step="1000" inputmode="numeric"><span class="unit">AED</span></div>
+            <p class="field-note">Excluded activities, non-qualifying work with non-free-zone customers, and sales to free zone persons that are not the beneficial recipient.</p>
+          </div>
+          <div class="field">
+            <label for="nonQualTi">Taxable income that is not qualifying income</label>
+            <div class="input-row"><input type="number" id="nonQualTi" name="nonQualTi" value="0" min="0" step="1000" inputmode="numeric"><span class="unit">AED</span></div>
+            <p class="field-note">The QFZP pays 9% on this from the first dirham.</p>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button class="btn btn-primary" type="submit">Calculate</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="resetBtn">Reset</button>
+        </div>
+      </form>
+
+      <div>
+        <div class="card result-card" id="resultCard" aria-live="polite">
+          <div class="result-head">
+            <div class="rh-label" id="headLabel">Corporate tax with SBR</div>
+            <div class="rh-value" id="headValue">AED 0</div>
+            <div class="rh-sub" id="headSub">Taxable income treated as nil.</div>
+            <span class="rh-pill" id="headPill">Elect SBR</span>
+          </div>
+          <div class="result-body">
+            <ul class="kpis" id="kpis"></ul>
+            <table class="result-tbl" id="cmpTable">
+              <thead><tr><th>Line</th><th class="r">With SBR</th><th class="r">Without SBR</th></tr></thead>
+              <tbody></tbody>
+            </table>
+            <div id="trap" class="callout warn" hidden><span class="ci">!</span><div></div></div>
+            <div id="qfzpPanel" hidden style="margin-top:16px"></div>
+            <h3 style="font-size:14.5px;margin:18px 0 2px" id="checksTitle">Six conditions</h3>
+            <ul class="checks" id="checks"></ul>
+            <h3 style="font-size:14.5px;margin:18px 0 2px" id="nextTitle">What to do before you file</h3>
+            <ol class="steps" id="nextSteps"></ol>
+          </div>
+          <div class="result-foot"><span id="footNote">Estimates only — not tax advice.</span><span>ghaf · ae-calc</span></div>
+        </div>
+        <p class="field-note" id="checkedNote">Rules checked 3 December 2026 against FTA and Ministry of Finance material.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section prose">
+    <h2>What changed: the 2026 deadline moved to 2029</h2>
+    <p>Almost everything published about Small Business Relief still says it ends with the tax period closing on <b>31 December 2026</b>. That was true until the summer of 2026. On <b>29 July 2026</b> the Minister of State for Financial Affairs issued <b>Ministerial Decision No. 131 of 2026</b>, which replaced clause 2 of Article 2 of Ministerial Decision No. 73 of 2023. The AED 3,000,000 threshold now applies to tax periods ending <b>on or before 31 December 2029</b>. The Ministry of Finance announced the change on 7 August 2026.</p>
+    <p>Nothing else moved. The threshold is still AED 3,000,000 measured in the relevant period and in every earlier period. A Qualifying Free Zone Person and a constituent company of a multinational group are still excluded. A loss or net interest expenditure in an election period still cannot be carried forward. The artificial-separation rule still applies.</p>
+    <p>What it means in practice depends on your year-end:</p>
+    <div class="tbl-wrap">
+      <table class="srctbl">
+        <thead><tr><th>Financial year ends</th><th>Last period SBR can cover</th><th>Elections left, counting 2026</th></tr></thead>
+        <tbody>
+          <tr><td>31 December</td><td>Year ending 31 December 2029</td><td class="r">4 (2026, 2027, 2028, 2029)</td></tr>
+          <tr><td>30 June</td><td>Year ending 30 June 2029</td><td class="r">3 (FY2026, FY2027, FY2028)</td></tr>
+          <tr><td>31 March</td><td>Year ending 31 March 2029</td><td class="r">3 (FY ending Mar 2027, 2028, 2029)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">A period that begins in 2029 and ends in 2030 falls outside the relief. The decision says nothing about periods after 2029; without a further amendment, the relief lapses there.</p>
+
+    <h2>The two bills, side by side</h2>
+    <p>Small Business Relief is not a special rate. Electing it means the taxable person is <b>treated as having no taxable income</b> for the period. The company still registers, still files a return, and still keeps arm's-length records for related-party dealings — it simply declares nil.</p>
+    <div class="tbl-wrap">
+      <table class="srctbl">
+        <thead><tr><th>Taxable income</th><th class="r">Standard rates</th><th class="r">With SBR (eligible)</th><th class="r">What electing saves</th></tr></thead>
+        <tbody>
+          <tr><td>AED 0 or a loss</td><td class="r">0</td><td class="r">0</td><td class="r">0 — but a loss is forfeited</td></tr>
+          <tr><td>AED 300,000</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+          <tr><td>AED 375,000</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+          <tr><td>AED 610,000</td><td class="r">21,150</td><td class="r">0</td><td class="r">21,150</td></tr>
+          <tr><td>AED 1,000,000</td><td class="r">56,250</td><td class="r">0</td><td class="r">56,250</td></tr>
+          <tr><td>AED 2,500,000</td><td class="r">191,250</td><td class="r">0</td><td class="r">191,250</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="formula">Standard corporate tax = 9% × (taxable income − losses used − 375,000), floored at zero
+Losses used ≤ 75% × taxable income before relief
+SBR (elected, eligible) = AED 0, and the period's own loss and interest carry-forward are forfeited</div>
+
+    <h2>Four traps that change the answer</h2>
+    <h3>1. A loss year is the worst year to elect</h3>
+    <p>Electing treats taxable income as nil, and a tax loss is negative taxable income. The FTA's own example is blunt: a business with AED 2,500,000 of revenue and AED 3,500,000 of costs has a AED 1,000,000 loss; electing SBR means the loss is not declared and cannot be carried forward. The relief saves nothing that year, because a loss year already pays no tax. It costs up to 9% of the loss in future tax, and the loss can offset at most 75% of the taxable income of any later period.</p>
+    <h3>2. The revenue line is a one-way door</h3>
+    <p>Revenue above AED 3,000,000 in any single period ends eligibility for that period <b>and every later one</b>, even if revenue falls back. Revenue is gross income, not profit, and it includes one-off receipts such as the proceeds of selling an asset. A business at AED 2.9 million that sells a van, a licence or a property can cross the line without earning a dirham more from customers. Watch the number before a disposal, not after.</p>
+    <h3>3. The free zone de minimis is five periods, not one</h3>
+    <p>A Qualifying Free Zone Person keeps its 0% rate only while non-qualifying revenue stays at or below the lower of 5% of total revenue and AED 5,000,000. Breach it and the entity is not a QFZP from the beginning of that period and for the four that follow — no part-year split, no pro-rata. Everything is then taxed under the standard rates, including income that would have been qualifying. Below AED 100,000,000 of revenue the 5% arm is always the binding one, so a company with AED 20,000,000 of revenue has an allowance of AED 1,000,000, not AED 5,000,000.</p>
+    <h3>4. A QFZP cannot have both</h3>
+    <p>SBR is closed to a QFZP. A QFZP also gets no AED 375,000 band on its non-qualifying income: 9% applies from the first dirham. The way out is an election under Article 19 to be taxed under the standard rules, which restores access to SBR, loss relief and tax grouping — but binds the entity for five tax periods. Model all five before signing, because a business that elects out and then has a good year cannot walk back in.</p>
+
+    <h2>Worked examples</h2>
+    <div class="example-grid">
+      <div class="example">
+        <h4>Trading LLC, Dubai mainland</h4>
+        <p>Revenue AED 2,400,000 · taxable income AED 610,000 · no losses</p>
+        <p>Standard: 9% × (610,000 − 375,000) = <b>AED 21,150</b></p>
+        <p class="out">Elect SBR: AED 0 — saves 21,150.</p>
+      </div>
+      <div class="example">
+        <h4>Consultancy in a loss year</h4>
+        <p>Revenue AED 2,900,000 · loss AED 180,000 · expects AED 700,000 next year</p>
+        <p>Electing: AED 0 now, loss gone. Not electing: the loss offsets 180,000 next year, saving <b>AED 16,200</b>.</p>
+        <p class="out">Do not elect — file the loss instead.</p>
+      </div>
+      <div class="example">
+        <h4>Free zone QFZP near the line</h4>
+        <p>Revenue AED 8,000,000 · non-qualifying revenue AED 600,000 · limit AED 400,000 · taxable income AED 1,200,000 · non-qualifying taxable income AED 300,000</p>
+        <p>Inside the limit the bill would be 9% × 300,000 = <b>AED 27,000</b> a period. Breaching it: 0%/9% standard on 1,200,000 = <b>AED 74,250</b>, and the same exposure for four more periods.</p>
+        <p class="out">Five periods: 135,000 against 371,250 — the breach costs 236,250, and revenue above 3m means SBR cannot rescue it.</p>
+      </div>
+    </div>
+
+    <h2 id="freezone">Free zone: how the de minimis limit actually binds</h2>
+    <p>The limit is the <b>lower</b> of two numbers, and most owners remember the larger one. The AED 5,000,000 cap only binds once total revenue passes AED 100,000,000; below that, 5% of revenue is always the smaller allowance.</p>
+    <div class="tbl-wrap">
+      <table class="srctbl">
+        <thead><tr><th>Total revenue (test base)</th><th class="r">5% of revenue</th><th class="r">Cash cap</th><th class="r">Non-qualifying allowance</th></tr></thead>
+        <tbody>
+          <tr><td>AED 10,000,000</td><td class="r">500,000</td><td class="r">5,000,000</td><td class="r">500,000</td></tr>
+          <tr><td>AED 20,000,000</td><td class="r">1,000,000</td><td class="r">5,000,000</td><td class="r">1,000,000</td></tr>
+          <tr><td>AED 100,000,000</td><td class="r">5,000,000</td><td class="r">5,000,000</td><td class="r">5,000,000</td></tr>
+          <tr><td>AED 300,000,000</td><td class="r">15,000,000</td><td class="r">5,000,000</td><td class="r">5,000,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Three kinds of revenue sit outside both the numerator and the denominator: revenue attributable to a domestic or foreign permanent establishment, revenue from immovable property in a free zone that is not commercial property (or is commercial property sold or let to a non-free-zone person), and revenue from intellectual property other than qualifying intellectual property. Leaving them out shrinks the allowance, not enlarges it.</p>
+    <p>Inside the allowance, non-qualifying revenue is still <b>qualifying income taxed at 0%</b>. That is the counter-intuitive part: a small amount of the wrong work does not cost 9% — it costs nothing, as long as it stays under the line. Above the line, the whole period flips to the standard rates.</p>
+
+    <h2>Checklist before you file</h2>
+    <ol class="steps">
+      <li><b>Fix the revenue number.</b> Gross income under the accounting standards you use, at arm's length, including asset disposals and every activity of the same person. Compare it with AED 3,000,000 and with every earlier period since 1 June 2023.</li>
+      <li><b>Confirm you are a resident person and not excluded.</b> A QFZP and a member of a large multinational group cannot elect, whatever the revenue.</li>
+      <li><b>Decide on the loss.</b> If this period is a loss, do not elect unless you are certain the loss will never be used. A loss is worth up to 9% of its amount, capped by the 75% rule.</li>
+      <li><b>Check net interest expenditure.</b> The part above the 30% EBITDA limit normally carries forward; electing SBR forfeits it for that period.</li>
+      <li><b>Free zone: track non-qualifying revenue monthly.</b> One order in December can breach the limit for the whole period and the next four.</li>
+      <li><b>Tick the election in the return.</b> The return is due within nine months of the period end. A return filed without the election cannot be reopened to add it.</li>
+      <li><b>Keep the evidence.</b> Revenue workings, the earlier-period test, and the reason for electing or not electing belong in the tax file.</li>
+      <li><b>Diarise 2029.</b> If the relief is not extended again, the period ending 31 December 2029 is the last one, and 2030 needs a different plan.</li>
+    </ol>
+
+    <h2 id="faq">Frequently asked</h2>
+    <div class="faq">
+      <details><summary>Is Small Business Relief still available in 2026?</summary><p>Yes, and for three years longer than most guides say. Ministerial Decision No. 131 of 2026, issued on 29 July 2026, replaced clause 2 of Article 2 of Ministerial Decision No. 73 of 2023 so that the AED 3,000,000 threshold applies to tax periods ending on or before 31 December 2029. The Ministry of Finance announced the extension on 7 August 2026. The FTA's Small Business Relief guide is dated August 2023 and still shows the old 2026 cut-off.</p></details>
+      <details><summary>What is the revenue test?</summary><p>Revenue must be AED 3,000,000 or less in the tax period and in every earlier tax period since 1 June 2023. Revenue is the gross amount of income under the accounting standards used, measured at arm's length — not profit. It includes one-off receipts such as the proceeds of selling an asset. The test is one-way: once revenue exceeds AED 3,000,000 in any period, the relief cannot be elected for that period or any later one, even if revenue falls back.</p></details>
+      <details><summary>Who cannot elect it?</summary><p>A Qualifying Free Zone Person cannot, because it already pays 0% on its qualifying income. Nor can a constituent company of a multinational enterprise group whose consolidated group revenue exceeds AED 3.15 billion and that files a country-by-country report. For those entities the standard rates, or the 15% domestic minimum top-up tax, apply instead.</p></details>
+      <details><summary>What does electing give up?</summary><p>In an election period the taxable person is treated as having no taxable income, and the other exemptions, reliefs and deductions do not apply. A tax loss incurred in that period cannot be carried forward, and net interest expenditure of that period cannot be carried forward either. Losses and interest from earlier periods in which the relief was not elected remain available in later periods in which it is not elected.</p></details>
+      <details><summary>Should a loss-making company elect?</summary><p>Usually not. A loss year already pays no corporate tax, so electing saves nothing in cash, while the loss disappears. A loss is worth up to 9% of its amount in tax, subject to the cap that brought-forward losses can offset at most 75% of a period's taxable income before relief. Elect in profitable periods inside the threshold and file the standard return in loss years.</p></details>
+      <details><summary>What does a company above AED 3 million pay?</summary><p>The standard rates: 0% on taxable income up to AED 375,000 and 9% on the part above it, after deducting brought-forward tax losses (capped at 75% of taxable income before relief). Taxable income of AED 1,000,000 pays 9% of AED 625,000, which is AED 56,250.</p></details>
+      <details><summary>Does a natural person pay corporate tax?</summary><p>Only on business income, and only where total turnover from business or business activities in the UAE exceeds AED 1,000,000 in a Gregorian calendar year. Wages, personal investment income and real estate investment income are outside corporate tax and are not counted in that threshold. Turnover above AED 1,000,000 but not above AED 3,000,000 may still elect Small Business Relief.</p></details>
+      <details><summary>What is the QFZP de minimis rule?</summary><p>Non-qualifying revenue must not exceed the lower of 5% of total revenue and AED 5,000,000 in the tax period. Below AED 100,000,000 of revenue the 5% arm is always the lower one. Non-qualifying revenue is revenue from excluded activities, from activities that are not qualifying activities where the other party is not a free zone person, and from transactions with a free zone person that is not the beneficial recipient. Failing the test, or electing out under Article 19, means the entity is not a QFZP from the beginning of that period and for the following four.</p></details>
+      <details><summary>What tax does a QFZP pay on non-qualifying income?</summary><p>9% from the first dirham. A QFZP pays 0% on qualifying income and 9% on taxable income that is not qualifying income, without the AED 375,000 band. When it loses QFZP status, the whole taxable income is taxed under the standard rates for five periods: 0% up to AED 375,000 and 9% above.</p></details>
+      <details><summary>When is the return due and when is the election made?</summary><p>Within nine months of the end of the tax period. The SBR election is made inside the corporate tax return for each period, so a calendar-year company elects for 2026 by 30 September 2027. A return filed without the election cannot be reopened to add it later.</p></details>
+      <details><summary>Does the 15% top-up tax affect small UAE companies?</summary><p>No. The UAE domestic minimum top-up tax applies to constituent entities of multinational enterprise groups with annual consolidated revenue of EUR 750 million or more, for financial years beginning on or after 1 January 2025. A UAE-only group is outside it whatever its size, and a company below that group revenue threshold stays on the 0% and 9% rates.</p></details>
+    </div>
+
+    <h2>Sources</h2>
+    <table class="srctbl">
+      <thead><tr><th>Point</th><th>Instrument</th></tr></thead>
+      <tbody>
+        <tr><td>Standard rates 0% / 9%, AED 375,000</td><td>Federal Decree-Law No. 47 of 2022, Art. 3(1); Cabinet Decision No. 116 of 2022</td></tr>
+        <tr><td>Small Business Relief threshold and conditions</td><td>Ministerial Decision No. 73 of 2023, Arts. 2–6</td></tr>
+        <tr><td>Relief extended to tax periods ending 31 Dec 2029</td><td>Ministerial Decision No. 131 of 2026 (issued 29 July 2026); MoF announcement, 7 August 2026</td></tr>
+        <tr><td>FTA small business relief guidance</td><td>FTA, Small Business Relief (CTGSBR1) — August 2023 edition, still showing 2026</td></tr>
+        <tr><td>QFZP rates and loss of status</td><td>Federal Decree-Law No. 47 of 2022, Arts. 3(2), 18, 19; Cabinet Decision No. 100 of 2023</td></tr>
+        <tr><td>De minimis 5% / AED 5,000,000 and five-period consequence</td><td>Ministerial Decision No. 265 of 2023, Arts. 3 and 5; Ministerial Decision No. 229 of 2025</td></tr>
+        <tr><td>Loss relief 75% cap</td><td>Federal Decree-Law No. 47 of 2022, Art. 37</td></tr>
+        <tr><td>Natural person AED 1,000,000 turnover threshold</td><td>Federal Decree-Law No. 47 of 2022; FTA Basic Tax Information Bulletin (natural persons)</td></tr>
+        <tr><td>Domestic minimum top-up tax 15%, EUR 750m</td><td>Federal Decree-Law No. 60 of 2023; Cabinet Decision No. 142 of 2024</td></tr>
+        <tr><td>Return due within nine months</td><td>Federal Decree-Law No. 47 of 2022, Art. 53</td></tr>
+      </tbody>
+    </table>
+    <p class="small">This page is an estimate built from published UAE legislation and FTA material checked on 3 December 2026. It is not tax or legal advice; free zone status, qualifying income and permanent establishment questions depend on your facts. Confirm the position with a UAE tax adviser before filing.</p>
+  </section>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="./"><span class="brand-mark">AE</span><span>Ghaf Tax Lab</span></a>
+        <p class="foot-note">Free, browser-only calculators for UAE companies, free zone entities and their advisers. No account, no server, no data leaves the page.</p>
+      </div>
+      <div>
+        <h4>This site</h4>
+        <ul>
+          <li><a href="small-business-relief-calculator.html">Small Business Relief calculator</a></li>
+          <li><a href="#freezone">Free zone de minimis</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Other labs</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/b2b-calc/">B2B Calc Lab</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/taxcheck-kr/">Tax Check KR</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/au-calc/">Payday Lab AU</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">All tools</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">Ghaf Tax Lab is an independent tool and is not affiliated with the Federal Tax Authority or the Ministry of Finance. Rates and rules checked 3 December 2026.</p>
+  </div>
+</footer>
+
+<script src="calc.js"></script>
+<script>
+(function () {
+  'use strict';
+  var S = GhafCalc.STR.en;
+  var fmt = function (n) { return S.cur + GhafCalc.fmt(n, 'en'); };
+  var $ = function (id) { return document.getElementById(id); };
+  var form = $('form');
+
+  var PILL = {
+    elect: ['pillElect', 'pill-elect'],
+    neutral: ['pillNeutral', 'pill-neutral'],
+    avoid: ['pillAvoid', 'pill-avoid'],
+    'avoid-interest': ['pillAvoid', 'pill-avoid'],
+    ineligible: ['pillIneligible', 'pill-avoid'],
+    outside: ['pillOutside', 'pill-info'],
+    'qfzp-clean': ['pillQfzpClean', 'pill-good pill-elect'],
+    'qfzp-stay': ['pillQfzpStay', 'pill-elect'],
+    'qfzp-compare': ['pillQfzpCompare', 'pill-neutral'],
+    'qfzp-lost': ['pillQfzpLost', 'pill-avoid'],
+    'qfzp-lost-sbr': ['pillQfzpLostSbr', 'pill-neutral']
+  };
+
+  function readInput() {
+    return {
+      entity: $('entity').value,
+      periodEnd: $('periodEnd').value,
+      revenue: $('revenue').value,
+      priorAbove: $('priorAbove').value,
+      mne: $('mne').checked,
+      ti: $('ti').value,
+      lossBf: $('lossBf').value,
+      interestCf: $('interestCf').value,
+      futureTi: $('futureTi').value,
+      nonQualRevenue: $('nonQualRevenue').value,
+      nonQualTi: $('nonQualTi').value
+    };
+  }
+
+  function checkText(c, r) {
+    var map = {
+      revenue: fmt(r.revenue),
+      threshold: fmt(GhafCalc.C.threshold),
+      end: '31 Dec 2029'
+    };
+    var base = S['ck_' + c.key] || c.key;
+    var detail = S['ck_' + c.key + (c.ok ? '_ok' : '_no')] || '';
+    return { label: GhafCalc.fmt ? base : base, detail: tpl(detail, map) };
+  }
+  function tpl(s, map) {
+    return String(s || '').replace(/\{(\w+)\}/g, function (m, k) { return map[k] != null ? map[k] : m; });
+  }
+
+  function render() {
+    var r = GhafCalc.compute(readInput());
+    var q = r.qfzp;
+
+    // header
+    var headLabel = S.headlineSbr, headValue = fmt(0), headSub = S.headSubSbr;
+    if (r.verdict === 'outside') {
+      headLabel = S.headlineOutside; headValue = fmt(0); headSub = tpl(S.headSubOutside, { revenue: fmt(r.revenue) });
+    } else if (q) {
+      headLabel = S.kpiQfzpTax; headValue = fmt(q.deMinOk ? q.qfzpTax : r.std.tax);
+      headSub = q.deMinOk ? S.qfzpNoBand : S.qfzpOver.replace('{excess}', fmt(q.excess));
+    } else if (r.verdict !== 'elect' && r.verdict !== 'neutral') {
+      headLabel = S.headlineStd; headValue = fmt(r.std.tax);
+      headSub = tpl(S.headSubStd, { threshold: fmt(GhafCalc.C.threshold) });
+    }
+    $('headLabel').textContent = headLabel;
+    $('headValue').textContent = headValue;
+    $('headSub').textContent = headSub;
+    var p = PILL[r.verdict] || PILL.ineligible;
+    var pill = $('headPill');
+    pill.textContent = S[p[0]];
+    pill.className = 'rh-pill ' + p[1];
+
+    // kpis
+    var kpi = [];
+    if (q) {
+      if (q.deMinOk) {
+        kpi.push([S.kpiQfzpTax, fmt(q.qfzpTax)]);
+        kpi.push([S.kpiDeMin, fmt(q.deMinLimit)]);
+        kpi.push([S.kpiFiveQfzp, fmt(q.fiveQfzp)]);
+      } else {
+        kpi.push([S.kpiDeMin, fmt(q.deMinLimit)]);
+        kpi.push([S.kpiFiveStd, fmt(q.fiveStandard)]);
+        kpi.push([S.kpiSaving, q.sbrIfNotQfzp ? fmt(q.fiveStandard) : '—']);
+      }
+    } else if (r.verdict === 'outside') {
+      kpi.push([S.kpiDeMin, fmt(GhafCalc.C.natCap)]);
+    } else {
+      kpi.push([S.kpiSaving, fmt(r.sbrSaving)]);
+      kpi.push([S.kpiLoss, r.lossCreated > 0 ? fmt(r.lossCreated) : '—']);
+      kpi.push([S.kpiHeadroom, (r.headroom >= 0 ? fmt(r.headroom) : '−' + fmt(-r.headroom))]);
+    }
+    $('kpis').innerHTML = kpi.map(function (k) {
+      return '<li class="kpi"><dt>' + k[0] + '</dt><dd>' + k[1] + '</dd></li>';
+    }).join('');
+
+    // table
+    var tb = $('cmpTable').querySelector('tbody');
+    if (q) {
+      tb.innerHTML =
+        '<tr><td>' + S.tblBase + '<small>Qualifying income at 0%</small></td><td class="r">' + fmt(0) + '</td><td class="r">' + fmt(q.qfzpTax) + '</td></tr>' +
+        '<tr class="total"><td>' + S.tblTax + '</td><td class="r">' + fmt(q.deMinOk ? 0 : q.qfzpTax) + '</td><td class="r">' + fmt(q.qfzpTax) + '</td></tr>';
+      $('cmpTable').querySelectorAll('th')[1].textContent = 'Standard rates';
+      $('cmpTable').querySelectorAll('th')[2].textContent = 'As a QFZP';
+    } else {
+      $('cmpTable').querySelectorAll('th')[1].textContent = S.tblSbr;
+      $('cmpTable').querySelectorAll('th')[2].textContent = S.tblStd;
+      tb.innerHTML =
+        '<tr><td>' + S.tblTi + '</td><td class="r">' + (r.ti < 0 ? '−' + fmt(-r.ti) : fmt(r.ti)) + '</td><td class="r">' + (r.ti < 0 ? '−' + fmt(-r.ti) : fmt(r.ti)) + '</td></tr>' +
+        '<tr><td>' + S.tblLoss + '</td><td class="r">' + fmt(0) + '</td><td class="r">' + fmt(r.std.lossUsed) + '</td></tr>' +
+        '<tr><td>' + S.tblBase + '</td><td class="r">' + fmt(0) + '</td><td class="r">' + fmt(Math.max(0, r.std.base)) + '</td></tr>' +
+        '<tr class="total"><td>' + S.tblTax + '</td><td class="r">' + fmt(0) + '</td><td class="r">' + fmt(r.std.tax) + '</td></tr>';
+    }
+
+    // trap
+    var trap = $('trap');
+    var t = '';
+    if (q) {
+      if (!q.deMinOk) {
+        t = tpl(S.qfzpOver, { excess: fmt(q.excess) }) + ' ' + tpl(S.qfzpFive, { fiveQfzp: fmt(q.fiveQfzp), fiveStd: fmt(q.fiveStandard) });
+        if (q.sbrIfNotQfzp) t += ' ' + S.qfzpSbr;
+      } else {
+        t = q.qfzpTax > 0 ? S.qfzpElectOut : S.qfzpClean;
+      }
+    } else if (r.verdict === 'outside') {
+      t = S.trapOutside;
+    } else if (!r.sbrEligible) {
+      t = S.trapIneligible;
+    } else if (r.lossCreated > 0) {
+      t = r.lossValueKnown
+        ? tpl(S.trapLossKnown, { loss: fmt(r.lossCreated), future: fmt(parseFloat($('futureTi').value) || 0), value: fmt(r.lossValue) })
+        : tpl(S.trapLoss, { loss: fmt(r.lossCreated), value: fmt(r.lossValue) });
+    } else if (r.verdict === 'avoid-interest') {
+      t = tpl(S.trapInterest, { interest: fmt(r.interestCf), value: fmt(r.interestValue) });
+    } else if (r.verdict === 'neutral') {
+      t = S.trapNeutral;
+    } else if (r.verdict === 'elect') {
+      t = (r.headroom >= 0 && r.headroom < 300000)
+        ? tpl(S.trapRevenue, { gap: fmt(r.headroom) })
+        : S.trapNone;
+    }
+    trap.hidden = !t;
+    trap.className = 'callout ' + ((r.verdict === 'elect' || r.verdict === 'qfzp-clean') ? 'good' : (r.verdict === 'neutral' ? '' : 'warn'));
+    trap.querySelector('div').innerHTML = t;
+
+    // qfzp panel
+    var qp = $('qfzpPanel');
+    if (q) {
+      var pct = q.deMinLimit > 0 ? Math.min(100, (q.nonQualRevenue / q.deMinLimit) * 100) : 100;
+      qp.hidden = false;
+      qp.innerHTML =
+        '<h3 style="font-size:14.5px;margin:0 0 2px">' + S.qfzpTitle + '</h3>' +
+        '<p style="font-size:13.2px;color:var(--sub);margin:4px 0 0">' + S.qfzpIntro + '</p>' +
+        '<div class="minibar' + (q.deMinOk ? '' : ' over') + '">' +
+        '<div class="track"><i class="fill" style="width:' + pct.toFixed(1) + '%"></i></div>' +
+        '<div class="scale"><span>' + tpl(S.qfzpBar, { nonQual: fmt(q.nonQualRevenue), limit: fmt(q.deMinLimit) }) + '</span></div></div>' +
+        '<div class="callout ' + (q.deMinOk ? 'good' : 'warn') + '" style="margin-top:12px"><span class="ci">' + (q.deMinOk ? '✓' : '!') + '</span><div>' +
+        (q.deMinOk ? S.qfzpOk : tpl(S.qfzpOver, { excess: fmt(q.excess) })) + ' ' + S.qfzpNoBand + '</div></div>';
+    } else {
+      qp.hidden = true;
+      qp.innerHTML = '';
+    }
+
+    // checks
+    $('checksTitle').textContent = S.checksTitle;
+    $('checks').innerHTML = r.checks.map(function (c) {
+      var base = S['ck_' + c.key] || c.key;
+      var detail = tpl(S['ck_' + c.key + (c.ok ? '_ok' : '_no')] || '', { revenue: fmt(r.revenue) });
+      return '<li class="' + (c.ok ? 'ok' : 'no') + '"><span class="ic">' + (c.ok ? '✓' : '✕') + '</span><span>' + base + (detail ? '<small>' + detail + '</small>' : '') + '</span></li>';
+    }).join('');
+
+    // next steps
+    $('nextTitle').textContent = S.nextTitle;
+    var steps = [];
+    if (q) {
+      steps.push(q.deMinOk && q.qfzpTax === 0 ? S.qfzpClean : S.qfzpElectOut);
+      if (!q.deMinOk) steps.push(S.qfzpSbr);
+      steps.push(S.nextElect);
+    } else if (r.verdict === 'outside') {
+      steps.push(S.nextOutside);
+    } else if (!r.sbrEligible) {
+      steps.push(S.nextIneligible);
+      steps.push(S.nextElect);
+    } else if (r.verdict === 'elect' || r.verdict === 'qfzp-lost-sbr') {
+      steps.push(S.nextElect);
+      steps.push(S.nextAvoid);
+    } else if (r.verdict === 'avoid' || r.verdict === 'avoid-interest' || r.verdict === 'ineligible') {
+      steps.push(S.nextAvoid);
+      steps.push(S.nextElect);
+    } else {
+      steps.push(S.nextNeutral);
+      steps.push(S.nextElect);
+    }
+    $('nextSteps').innerHTML = steps.map(function (s) { return '<li>' + s + '</li>'; }).join('');
+
+    $('checkedNote').textContent = S.noteChecked;
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  form.addEventListener('input', function () {
+    $('qfzpBlock').hidden = $('entity').value !== 'fzqfzp';
+    render();
+  });
+  form.addEventListener('change', function () {
+    $('qfzpBlock').hidden = $('entity').value !== 'fzqfzp';
+    render();
+  });
+  document.querySelectorAll('.chip[data-rev]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $('revenue').value = b.getAttribute('data-rev');
+      document.querySelectorAll('.chip[data-rev]').forEach(function (x) { x.classList.remove('is-on'); });
+      b.classList.add('is-on');
+      render();
+    });
+  });
+  $('resetBtn').addEventListener('click', function () {
+    form.reset();
+    $('periodEnd').value = '2026-12-31';
+    $('revenue').value = '2400000';
+    $('ti').value = '610000';
+    $('qfzpBlock').hidden = true;
+    render();
+  });
+  render();
+})();
+</script>
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js"
+        data-report-target="#resultCard"
+        data-cta-href="https://jwrkh0943-ctrl.github.io/b2b-calc/"
+        data-cta-label="More business calculators"
+        data-cta-note="B2B Calc Lab"
+        data-lang="en"></script>
+</body>
+</html>

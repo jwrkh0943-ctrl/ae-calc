@@ -1,0 +1,26 @@
+# Ghaf Tax Lab — UAE corporate tax calculators
+
+> Free, static, browser-only calculators for UAE corporate tax. English and Arabic (RTL).
+> Base URL: https://jwrkh0943-ctrl.github.io/ae-calc/
+> Rules checked 3 December 2026 against Federal Decree-Law No. 47 of 2022, Ministerial Decision No. 73 of 2023,
+> Ministerial Decision No. 131 of 2026, Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 265 of 2023 and No. 229 of 2025.
+
+## Calculators
+
+- [Small Business Relief vs 9% calculator](https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html) — English.
+  Eligibility for Small Business Relief (revenue of AED 3,000,000 or less in the period and every earlier period, not a QFZP, not an MNE group member, tax periods ending on or before 31 December 2029), tax under the standard 0% / 9% rates instead, the 75% loss-relief cap, the loss and net interest forfeited by electing, the QFZP de minimis test (lower of 5% of revenue and AED 5,000,000, five-period consequence), and the AED 1,000,000 natural-person turnover threshold.
+- [Arabic version](https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator-ar.html) — العربية.
+
+## Key figures used
+
+- Standard corporate tax: 0% on taxable income up to AED 375,000, 9% above.
+- Small Business Relief: revenue threshold AED 3,000,000; applies to tax periods ending on or before 31 December 2029 (extended from 31 December 2026 by Ministerial Decision No. 131 of 2026).
+- Loss relief: brought-forward losses offset at most 75% of taxable income before relief.
+- QFZP: 0% on qualifying income, 9% on other taxable income without the AED 375,000 band; de minimis lower of 5% of total revenue and AED 5,000,000; breach means no QFZP status for the period and four more.
+- Natural person: business income within corporate tax only above AED 1,000,000 of turnover in a calendar year.
+- Domestic minimum top-up tax: 15% for MNE groups with consolidated revenue of EUR 750 million or more, fiscal years from 1 January 2025.
+
+## Notes
+
+- Estimates from published legislation, not tax advice. Free zone status, qualifying income and permanent establishment depend on facts.
+- No account, no server; every input stays in the browser.
