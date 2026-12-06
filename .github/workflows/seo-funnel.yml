@@ -237,6 +237,29 @@ jobs:
               return text[:m.start()] + tag + text[m.start():], True
 
 
+          SHOP_RE = re.compile(r'<p class="rc-shop"[^>]*>.*?</p>\n?', re.S)
+
+
+          def repair_report_share(text, cta):
+              """Fill an empty data-cta-label left by an earlier run."""
+              m = re.search(r'<script[^>]+src="https://rulecalc\.io/report-share\.js"[^>]*>', text)
+              if not m or not cta.get("label"):
+                  return text, False
+              tag = m.group(0)
+              if 'data-embed-only' in tag:
+                  return text, False
+              label_attr = 'data-cta-label="%s"' % html.escape(cta["label"], quote=True)
+              if 'data-cta-label=""' in tag:
+                  new = tag.replace('data-cta-label=""', label_attr)
+              elif "data-cta-label" not in tag:
+                  if "data-cta-href" not in tag:
+                      return text, False
+                  new = tag.replace("<script ", "<script " + label_attr + " ", 1)
+              else:
+                  return text, False
+              return text[:m.start()] + new + text[m.end():], True
+
+
           def add_footer_cta(text, cta):
               if not cta.get("href"):
                   return text, False
@@ -282,13 +305,19 @@ jobs:
                   cta = dict(DEFAULT_CTA)
                   cta.update({k: v for k, v in override.items() if v})
                   label, note = label_set(langs)
-                  cta.setdefault("label", label)
+                  if not cta.get("label"):
+                      cta["label"] = label
                   if not cta.get("note"):
                       cta["note"] = note
                   text, ch = add_report_share(text, langs, cta)
                   stats["rs"] = int(ch)
+                  text, ch2 = repair_report_share(text, cta)
+                  stats["rs"] += int(ch2)
+                  had_shop = bool(SHOP_RE.search(text))
+                  if had_shop:
+                      text = SHOP_RE.sub("", text, count=1)
                   text, ch = add_footer_cta(text, cta)
-                  stats["cta"] = int(ch)
+                  stats["cta"] = int(ch or had_shop)
 
               if text != raw:
                   if not DRY:
