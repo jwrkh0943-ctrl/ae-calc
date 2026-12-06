@@ -1,0 +1,28 @@
+name: rollout
+
+on:
+  push:
+    paths:
+      - '.github/workflows/usage-rollout.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply usage-counter and navigation patch
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/jwrkh0943-ctrl/jwrkh0943-ctrl.github.io/main/rollout/patch.py -o /tmp/patch.py
+          python3 /tmp/patch.py .
+      - name: Commit and push
+        run: |
+          git config user.name "jwrkh0943-ctrl"
+          git config user.email "jwrkh0943-ctrl@users.noreply.github.com"
+          rm -f .github/workflows/usage-rollout.yml
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Usage counter: load usage.js on every calculator page"
+          git push
