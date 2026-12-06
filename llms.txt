@@ -1,15 +1,15 @@
 # Ghaf Tax Lab — UAE corporate tax calculators
 
 > Free, static, browser-only calculators for UAE corporate tax. English and Arabic (RTL).
-> Base URL: https://jwrkh0943-ctrl.github.io/ae-calc/
+> Base URL: https://rulecalc.io/ae-calc/
 > Rules checked 3 December 2026 against Federal Decree-Law No. 47 of 2022, Ministerial Decision No. 73 of 2023,
 > Ministerial Decision No. 131 of 2026, Cabinet Decision No. 100 of 2023, Ministerial Decisions No. 265 of 2023 and No. 229 of 2025.
 
 ## Calculators
 
-- [Small Business Relief vs 9% calculator](https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator.html) — English.
+- [Small Business Relief vs 9% calculator](https://rulecalc.io/ae-calc/small-business-relief-calculator.html) — English.
   Eligibility for Small Business Relief (revenue of AED 3,000,000 or less in the period and every earlier period, not a QFZP, not an MNE group member, tax periods ending on or before 31 December 2029), tax under the standard 0% / 9% rates instead, the 75% loss-relief cap, the loss and net interest forfeited by electing, the QFZP de minimis test (lower of 5% of revenue and AED 5,000,000, five-period consequence), and the AED 1,000,000 natural-person turnover threshold.
-- [Arabic version](https://jwrkh0943-ctrl.github.io/ae-calc/small-business-relief-calculator-ar.html) — العربية.
+- [Arabic version](https://rulecalc.io/ae-calc/small-business-relief-calculator-ar.html) — العربية.
 
 ## Key figures used
 
