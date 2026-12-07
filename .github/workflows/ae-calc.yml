@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: rulecalc-seo-funnel
+  group: rulecalc-adsense-policy-${{ github.repository }}
   cancel-in-progress: false
 
 jobs:
