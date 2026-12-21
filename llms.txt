@@ -9,7 +9,7 @@
 
 - [Small Business Relief vs 9% calculator](https://rulecalc.io/ae-calc/small-business-relief-calculator.html) — English.
   Eligibility for Small Business Relief (revenue of AED 3,000,000 or less in the period and every earlier period, not a QFZP, not an MNE group member, tax periods ending on or before 31 December 2029), tax under the standard 0% / 9% rates instead, the 75% loss-relief cap, the loss and net interest forfeited by electing, the QFZP de minimis test (lower of 5% of revenue and AED 5,000,000, five-period consequence), and the AED 1,000,000 natural-person turnover threshold.
-- [Arabic version](https://rulecalc.io/ae-calc/small-business-relief-calculator-ar.html) — العربية.
+- [Arabic version](https://rulecalc.io/ae-calc/small-business-relief-calculator.html) — العربية.
 
 ## Key figures used
 

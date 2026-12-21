@@ -7,7 +7,7 @@
 <meta name="description" content="Check whether your UAE company can elect Small Business Relief on revenue of AED 3 million or less, what 9% would cost instead, and whether the loss trap says do not elect. Extended to tax periods ending 31 December 2029.">
 <link rel="canonical" href="https://rulecalc.io/ae-calc/small-business-relief-calculator.html">
 <link rel="alternate" hreflang="en" href="https://rulecalc.io/ae-calc/small-business-relief-calculator.html">
-<link rel="alternate" hreflang="ar" href="https://rulecalc.io/ae-calc/small-business-relief-calculator-ar.html">
+
 <link rel="alternate" hreflang="x-default" href="https://rulecalc.io/ae-calc/small-business-relief-calculator.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="google-adsense-account" content="ca-pub-2935953160873995">
@@ -57,20 +57,177 @@
 </script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[
-    {"@type":"Question","name":"Is Small Business Relief still available in 2026?","acceptedAnswer":{"@type":"Answer","text":"Yes, and for three years longer than most guides say. Ministerial Decision No. 131 of 2026, issued on 29 July 2026, replaced clause 2 of Article 2 of Ministerial Decision No. 73 of 2023 so that the AED 3,000,000 revenue threshold applies to tax periods ending on or before 31 December 2029. The Ministry of Finance announced the extension on 7 August 2026. The FTA's own Small Business Relief guide is dated August 2023 and still shows the old 2026 cut-off."}},
-    {"@type":"Question","name":"What is the revenue test for Small Business Relief?","acceptedAnswer":{"@type":"Answer","text":"Revenue must be AED 3,000,000 or less in the tax period and in every earlier tax period since 1 June 2023. Revenue is the gross amount of income under the accounting standards used, measured at arm's length, not profit. It includes one-off receipts such as the proceeds of selling an asset. The test is one-way: once revenue exceeds AED 3,000,000 in any period, the relief cannot be elected for that period or any later one, even if revenue falls back below the line."}},
-    {"@type":"Question","name":"Who cannot elect Small Business Relief?","acceptedAnswer":{"@type":"Answer","text":"A Qualifying Free Zone Person cannot elect it, because it already pays 0% on its qualifying income. Nor can a constituent company of a multinational enterprise group whose consolidated group revenue exceeds AED 3.15 billion and that files a country-by-country report. For those entities the standard rates, or the 15% domestic minimum top-up tax, apply instead."}},
-    {"@type":"Question","name":"What does electing Small Business Relief give up?","acceptedAnswer":{"@type":"Answer","text":"In an election period the taxable person is treated as having no taxable income, and the other exemptions, reliefs and deductions do not apply. A tax loss incurred in that period cannot be carried forward, and net interest expenditure of that period cannot be carried forward either. Losses and interest from earlier periods in which the relief was not elected remain available in later periods in which it is not elected."}},
-    {"@type":"Question","name":"Should a loss-making company elect Small Business Relief?","acceptedAnswer":{"@type":"Answer","text":"Usually not. A loss year already pays no corporate tax, so electing saves nothing in cash, while the loss disappears: it is not declared and cannot offset future taxable income. A loss is worth up to 9% of its amount in tax, subject to the cap that brought-forward losses can offset at most 75% of a period's taxable income before relief. Elect in profitable periods inside the threshold and file the standard return in loss years."}},
-    {"@type":"Question","name":"How much corporate tax does a UAE company pay above AED 3 million of revenue?","acceptedAnswer":{"@type":"Answer","text":"The standard rates apply: 0% on taxable income up to AED 375,000 and 9% on the part above it, after deducting brought-forward tax losses (capped at 75% of taxable income before relief). A company with AED 1,000,000 of taxable income pays 9% of AED 625,000, which is AED 56,250."}},
-    {"@type":"Question","name":"Does a natural person in the UAE have to pay corporate tax?","acceptedAnswer":{"@type":"Answer","text":"Only on business income, and only where total turnover from business or business activities in the UAE exceeds AED 1,000,000 in a Gregorian calendar year. Wages, personal investment income and real estate investment income are outside corporate tax and are not counted in that threshold. A natural person with turnover above AED 1,000,000 but not above AED 3,000,000 may elect Small Business Relief."}},
-    {"@type":"Question","name":"What is the de minimis rule for a Qualifying Free Zone Person?","acceptedAnswer":{"@type":"Answer","text":"Non-qualifying revenue must not exceed the lower of 5% of total revenue and AED 5,000,000 in the tax period. Below AED 100,000,000 of revenue the 5% arm is always the lower one. Non-qualifying revenue is revenue from excluded activities, from activities that are not qualifying activities where the other party is not a free zone person, and from transactions with a free zone person that is not the beneficial recipient. Failing the test, or electing out under Article 19, means the entity is not a QFZP from the beginning of that period and for the following four."}},
-    {"@type":"Question","name":"What tax does a QFZP pay on non-qualifying income?","acceptedAnswer":{"@type":"Answer","text":"9% from the first dirham. A Qualifying Free Zone Person pays 0% on qualifying income and 9% on taxable income that is not qualifying income, and it does not get the AED 375,000 band that applies under the standard rates. When it loses QFZP status, the whole taxable income is taxed under the standard rates for five periods: 0% up to AED 375,000 and 9% above."}},
-    {"@type":"Question","name":"When is the UAE corporate tax return due, and when is the SBR election made?","acceptedAnswer":{"@type":"Answer","text":"Within nine months of the end of the tax period. The Small Business Relief election is made inside the corporate tax return for each period, so a calendar-year company elects for 2026 by 30 September 2027. A return filed without the election cannot be reopened to add it later, which makes the checkbox a decision rather than a formality."}},
-    {"@type":"Question","name":"Does the 15% domestic minimum top-up tax affect small UAE companies?","acceptedAnswer":{"@type":"Answer","text":"No. The UAE domestic minimum top-up tax applies to constituent entities of multinational enterprise groups with annual consolidated revenue of EUR 750 million or more, for financial years beginning on or after 1 January 2025. A UAE-only group is outside it whatever its size, and a company below that group revenue threshold stays on the 0% and 9% rates."}}
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Small Business Relief still available in 2026?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, and for three years longer than most guides say. Ministerial Decision No. 131 of 2026, issued on 29 July 2026, replaced clause 2 of Article 2 of Ministerial Decision No. 73 of 2023 so that the AED 3,000,000 revenue threshold applies to tax periods ending on or before 31 December 2029. The Ministry of Finance announced the extension on 7 August 2026. The FTA's own Small Business Relief guide is dated August 2023 and still shows the old 2026 cut-off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the revenue test for Small Business Relief?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Revenue must be AED 3,000,000 or less in the tax period and in every earlier tax period since 1 June 2023. Revenue is the gross amount of income under the accounting standards used, measured at arm's length, not profit. It includes one-off receipts such as the proceeds of selling an asset. The test is one-way: once revenue exceeds AED 3,000,000 in any period, the relief cannot be elected for that period or any later one, even if revenue falls back below the line."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who cannot elect Small Business Relief?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Qualifying Free Zone Person cannot elect it, because it already pays 0% on its qualifying income. Nor can a constituent company of a multinational enterprise group whose consolidated group revenue exceeds AED 3.15 billion and that files a country-by-country report. For those entities the standard rates, or the 15% domestic minimum top-up tax, apply instead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does electing Small Business Relief give up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In an election period the taxable person is treated as having no taxable income, and the other exemptions, reliefs and deductions do not apply. A tax loss incurred in that period cannot be carried forward, and net interest expenditure of that period cannot be carried forward either. Losses and interest from earlier periods in which the relief was not elected remain available in later periods in which it is not elected."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should a loss-making company elect Small Business Relief?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually not. A loss year already pays no corporate tax, so electing saves nothing in cash, while the loss disappears: it is not declared and cannot offset future taxable income. A loss is worth up to 9% of its amount in tax, subject to the cap that brought-forward losses can offset at most 75% of a period's taxable income before relief. Elect in profitable periods inside the threshold and file the standard return in loss years."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much corporate tax does a UAE company pay above AED 3 million of revenue?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The standard rates apply: 0% on taxable income up to AED 375,000 and 9% on the part above it, after deducting brought-forward tax losses (capped at 75% of taxable income before relief). A company with AED 1,000,000 of taxable income pays 9% of AED 625,000, which is AED 56,250."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a natural person in the UAE have to pay corporate tax?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only on business income, and only where total turnover from business or business activities in the UAE exceeds AED 1,000,000 in a Gregorian calendar year. Wages, personal investment income and real estate investment income are outside corporate tax and are not counted in that threshold. A natural person with turnover above AED 1,000,000 but not above AED 3,000,000 may elect Small Business Relief."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the de minimis rule for a Qualifying Free Zone Person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non-qualifying revenue must not exceed the lower of 5% of total revenue and AED 5,000,000 in the tax period. Below AED 100,000,000 of revenue the 5% arm is always the lower one. Non-qualifying revenue is revenue from excluded activities, from activities that are not qualifying activities where the other party is not a free zone person, and from transactions with a free zone person that is not the beneficial recipient. Failing the test, or electing out under Article 19, means the entity is not a QFZP from the beginning of that period and for the following four."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What tax does a QFZP pay on non-qualifying income?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "9% from the first dirham. A Qualifying Free Zone Person pays 0% on qualifying income and 9% on taxable income that is not qualifying income, and it does not get the AED 375,000 band that applies under the standard rates. When it loses QFZP status, the whole taxable income is taxed under the standard rates for five periods: 0% up to AED 375,000 and 9% above."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When is the UAE corporate tax return due, and when is the SBR election made?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Within nine months of the end of the tax period. The Small Business Relief election is made inside the corporate tax return for each period, so a calendar-year company elects for 2026 by 30 September 2027. A return filed without the election cannot be reopened to add it later, which makes the checkbox a decision rather than a formality."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the 15% domestic minimum top-up tax affect small UAE companies?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The UAE domestic minimum top-up tax applies to constituent entities of multinational enterprise groups with annual consolidated revenue of EUR 750 million or more, for financial years beginning on or after 1 January 2025. A UAE-only group is outside it whatever its size, and a company below that group revenue threshold stays on the 0% and 9% rates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل الإعفاء الخاص بالأعمال الصغيرة متاح في 2026؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم، ولمدة ثلاث سنوات أطول مما تذكره معظم المقالات. القرار الوزاري رقم 131 لسنة 2026 الصادر في 29 يوليو 2026 استبدل البند 2 من المادة 2 من القرار الوزاري رقم 73 لسنة 2023، فأصبح سقف الإيرادات البالغ 3,000,000 درهم ينطبق على الفترات الضريبية المنتهية في 31 ديسمبر 2029 أو قبله. وأعلنت وزارة المالية التمديد في 7 أغسطس 2026، بينما دليل الهيئة الاتحادية للضرائب لا يزال بصيغة 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ما اختبار الإيرادات للإعفاء؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "يجب ألا تتجاوز الإيرادات 3,000,000 درهم في الفترة الضريبية وفي كل فترة سابقة منذ 1 يونيو 2023. الإيرادات هي الدخل الإجمالي وفق المعايير المحاسبية المطبقة وبمبدأ السعر المحايد، وليست الربح، وتشمل المتحصلات غير المتكررة مثل حصيلة بيع أصل. الاختبار في اتجاه واحد: بعد تجاوز 3,000,000 درهم في أي فترة لا يمكن اختيار الإعفاء في تلك الفترة ولا في أي فترة لاحقة حتى لو انخفضت الإيرادات."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "من لا يمكنه اختيار الإعفاء؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "الشخص المؤهل في المنطقة الحرة لا يمكنه اختياره لأنه يدفع 0% على دخله المؤهل أصلاً. كذلك الشركة المكونة في مجموعة شركات متعددة الجنسيات تتجاوز إيراداتها الموحدة 3.15 مليار درهم وتقدم تقريراً قُطرياً. تنطبق على هؤلاء الأسعار العادية أو ضريبة الحد الأدنى المحلية 15%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ماذا يتنازل عنه الشخص عند اختيار الإعفاء؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "في فترة الاختيار يُعد الشخص الخاضع للضريبة بلا دخل خاضع للضريبة، ولا تنطبق الإعفاءات والخصومات الأخرى. الخسارة الضريبية المتكبدة في تلك الفترة لا تُرحَّل، وكذلك صافي مصروف الفوائد. أما الخسائر والفوائد من فترات سابقة لم يُختر فيها الإعفاء فتبقى متاحة في الفترات اللاحقة التي لا يُختار فيها الإعفاء."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل تختار شركة خاسرة الإعفاء؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "عادة لا. سنة الخسارة لا تدفع ضريبة أصلاً، فالاختيار لا يوفر شيئاً نقداً بينما تختفي الخسارة. الخسارة تساوي ما يصل إلى 9% من قيمتها ضريبياً، مع سقف يقضي بألا تعوض الخسائر المرحّلة أكثر من 75% من الدخل الخاضع للضريبة قبل الخصم. اختر الإعفاء في الفترات المربحة داخل السقف وقدّم الإقرار العادي في سنوات الخسارة."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كم تدفع شركة تتجاوز إيراداتها 3 ملايين درهم؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "تُطبق الأسعار العادية: 0% حتى 375,000 درهم و9% على ما يزيد، بعد خصم الخسائر المرحّلة بحد 75%. دخل خاضع للضريبة قدره 1,000,000 درهم يدفع 9% من 625,000 درهم أي 56,250 درهماً."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يدفع الشخص الطبيعي ضريبة شركات في الإمارات؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "على دخل النشاط فقط، وفقط إذا تجاوز إجمالي إيرادات النشاط في الدولة 1,000,000 درهم في السنة الميلادية. الأجور ودخل الاستثمار الشخصي ودخل الاستثمار العقاري خارج نطاق الضريبة ولا تُحتسب في هذا الحد. ومن تتجاوز إيراداته المليون درهم ولا تتجاوز 3 ملايين يمكنه اختيار الإعفاء."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ما قاعدة الحد الأدنى للشخص المؤهل في المنطقة الحرة؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ألا تتجاوز الإيرادات غير المؤهلة الأقل بين 5% من إجمالي الإيرادات و5,000,000 درهم في الفترة الضريبية. وتحت 100,000,000 درهم من الإيرادات يكون فرع الـ5% هو الأقل دائماً. الإيرادات غير المؤهلة هي إيرادات الأنشطة المستثناة والأنشطة غير المؤهلة مع أطراف خارج المنطقة الحرة والمعاملات مع شخص في المنطقة الحرة ليس هو المستفيد الفعلي. ويؤدي تجاوز الاختبار أو الخروج بموجب المادة 19 إلى عدم اعتبار الكيان شخصاً مؤهلاً من بداية تلك الفترة ولأربع فترات تالية."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ما الضريبة على الدخل غير المؤهل للشخص المؤهل؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "9% من أول درهم. يدفع الشخص المؤهل 0% على الدخل المؤهل و9% على الدخل الخاضع للضريبة غير المؤهل، دون شريحة 375,000 درهم. وعند فقدان الصفة يخضع كامل الدخل للأسعار العادية لخمس فترات: 0% حتى 375,000 درهم و9% على ما يزيد."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "متى يُقدَّم الإقرار ومتى يُختار الإعفاء؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "خلال تسعة أشهر من نهاية الفترة الضريبية. ويُختار الإعفاء داخل إقرار ضريبة الشركات لكل فترة، فالشركة ذات السنة الميلادية تختار لعام 2026 قبل 30 سبتمبر 2027. والإقرار المقدم دون الاختيار لا يُعاد فتحه لإضافته لاحقاً."
+      }
+    }
   ]
 }
 </script>
@@ -85,7 +242,7 @@
       <a href="small-business-relief-calculator.html" aria-current="page"><span class="nav-long">SBR calculator</span><span class="nav-tiny">SBR</span></a>
       <a href="#freezone"><span class="nav-long">Free zone</span><span class="nav-tiny">FZ</span></a>
       <a href="#faq">FAQ</a>
-      <span class="lang-switch" role="group" aria-label="Language"><a href="small-business-relief-calculator.html" aria-current="true" hreflang="en">EN</a><a href="small-business-relief-calculator-ar.html" hreflang="ar" lang="ar">العربية</a></span>
+      <span class="lang-switch" role="group" aria-label="Language"><a href="small-business-relief-calculator.html" aria-current="true" hreflang="en">EN</a><a href="#merged-ae-calc-small-business-relief-calculator-ar-html" lang="ar">العربية</a></span>
     </nav>
   </div>
 </header>
@@ -372,6 +529,160 @@ SBR (elected, eligible) = AED 0, and the period's own loss and interest carry-fo
     <p class="small">This page is an estimate built from published UAE legislation and FTA material checked on 3 December 2026. It is not tax or legal advice; free zone status, qualifying income and permanent establishment questions depend on your facts. Confirm the position with a UAE tax adviser before filing.</p>
   </section>
 </div>
+
+<!-- Stage2 merge: ae-calc/small-business-relief-calculator-ar.html -->
+<details class="rc-merged-src" id="merged-ae-calc-small-business-relief-calculator-ar-html" style="margin:14px 0;padding:10px 14px;border:1px solid rgba(128,128,128,.3);border-radius:10px">
+<summary style="cursor:pointer;font-weight:700">Merged content from a previous page — حاسبة الإعفاء الخاص بالأعمال الصغيرة: 0% أم 9%؟ ضريبة الشركات الإماراتية 2026–2029</summary>
+<div class="rc-merged-body">
+<section class="hero">
+    <span class="eyebrow"><span class="dot"></span>محدّث في 3 ديسمبر 2026 · الإعفاء ممتد حتى 31 ديسمبر 2029</span>
+    <h3>ضريبة الشركات في الإمارات: هل تختار الإعفاء الخاص بالأعمال الصغيرة؟</h3>
+<div class="rc-local-badge" role="note" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;max-width:100%;margin:12px 0 0;padding:7px 13px;border:1px solid rgba(128,128,128,.35);border-radius:14px;background:rgba(128,128,128,.10);color:inherit;font-size:12.5px;line-height:1.5;font-weight:600;letter-spacing:.005em;white-space:normal">🔒 حساب 100% داخل متصفحك · بدون تسجيل · بياناتك لا تُرسل إلى أي مكان</div>
+
+    <p class="lede">إيرادات <b>3,000,000 درهم أو أقل</b> في هذه الفترة وفي كل فترة سابقة تعني دخلًا خاضعًا للضريبة بصفر — وضريبة شركات صفرًا — للفترات المنتهية في <b>31 ديسمبر 2029</b> أو قبله. وفوق ذلك السقف تُطبق الأسعار العادية: 0% على أول 375,000 درهم من الدخل الخاضع للضريبة و9% على ما يزيد. تحسب هذه الأداة الطريقين، وتخبرك بالسنوات التي يكون فيها الاختيار أكثر تكلفة من الإعفاء.</p>
+    <div class="hero-meta">
+      <span>القرار الوزاري 73 لسنة 2023 · القرار 131 لسنة 2026</span>
+      <span>المرسوم بقانون اتحادي 47 لسنة 2022</span>
+      <span>يشمل الحد الأدنى للمنطقة الحرة</span>
+      <span>مجاني، بلا تسجيل، ولا تخرج بياناتك من المتصفح</span>
+    </div>
+  </section>
+<section class="answer" aria-label="الإجابة السريعة">
+    <div class="txt">
+      <b>الإجابة السريعة.</b> إذا كانت الإيرادات 3,000,000 درهم أو أقل في هذه الفترة وفي كل فترة سابقة، وكنت لست شخصًا مؤهلًا في المنطقة الحرة ولست عضوًا في مجموعة شركات متعددة الجنسيات كبيرة، فإن اختيار الإعفاء يجعل ضريبة الشركات <b>صفر درهم</b>. وقد مُدد الإعفاء من 2026 إلى <b>31 ديسمبر 2029</b> في يوليو 2026، فتبقى للشركة ذات السنة الميلادية فترات 2026 و2027 و2028 و2029. أما إذا تجاوزت الإيرادات 3,000,000 درهم في أي فترة سابقة فقد أُغلق الباب نهائيًا — وإذا كانت هذه السنة خسارة فإن الاختيار يهدر الخسارة.
+    </div>
+  </section>
+<section class="section prose">
+    <h2>ما الذي تغيّر: الموعد انتقل من 2026 إلى 2029</h2>
+    <p>كل ما نُشر تقريباً عن الإعفاء الخاص بالأعمال الصغيرة لا يزال يقول إنه ينتهي بالفترة الضريبية المنتهية في <b>31 ديسمبر 2026</b>. كان ذلك صحيحاً حتى صيف 2026. في <b>29 يوليو 2026</b> أصدر وزير الدولة للشؤون المالية <b>القرار الوزاري رقم 131 لسنة 2026</b> الذي استبدل البند 2 من المادة 2 من القرار الوزاري رقم 73 لسنة 2023. أصبح سقف 3,000,000 درهم ينطبق على الفترات الضريبية المنتهية <b>في 31 ديسمبر 2029 أو قبله</b>، وأعلنت وزارة المالية التغيير في 7 أغسطس 2026.</p>
+    <p>ولم يتغير شيء آخر. السقف ما زال 3,000,000 درهم في الفترة المعنية وفي كل فترة سابقة. والشخص المؤهل في المنطقة الحرة والشركة المكونة في مجموعة متعددة الجنسيات ما زالا مستثنيين. والخسارة أو صافي مصروف الفوائد في فترة الاختيار لا يُرحَّل. وقاعدة الفصل الاصطناعي للنشاط ما زالت قائمة.</p>
+    <p>والأثر العملي يعتمد على نهاية سنتك المالية:</p>
+    <div class="tbl-wrap">
+      <table class="srctbl">
+        <thead><tr><th>نهاية السنة المالية</th><th>آخر فترة يغطيها الإعفاء</th><th>الاختيارات المتبقية احتساباً من 2026</th></tr></thead>
+        <tbody>
+          <tr><td>31 ديسمبر</td><td>السنة المنتهية في 31 ديسمبر 2029</td><td class="r">4 (2026، 2027، 2028، 2029)</td></tr>
+          <tr><td>30 يونيو</td><td>السنة المنتهية في 30 يونيو 2029</td><td class="r">3</td></tr>
+          <tr><td>31 مارس</td><td>السنة المنتهية في 31 مارس 2029</td><td class="r">3</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small">الفترة التي تبدأ في 2029 وتنتهي في 2030 خارج الإعفاء. ولا يقول القرار شيئاً عن الفترات بعد 2029؛ وبدون تعديل آخر ينتهي الإعفاء عندها.</p>
+
+    <h2>الفاتورتان جنباً إلى جنب</h2>
+    <p>الإعفاء ليس سعراً خاصاً. اختياره يعني أن الشخص الخاضع للضريبة <b>يُعد بلا دخل خاضع للضريبة</b> في تلك الفترة. فالشركة تسجل وقدم الإقرار وتحتفظ بسجلات السعر المحايد لمعاملات الأطراف المرتبطة — لكنها تعلن صفراً.</p>
+    <div class="tbl-wrap">
+      <table class="srctbl">
+        <thead><tr><th>الدخل الخاضع للضريبة</th><th class="r">الأسعار العادية</th><th class="r">مع الإعفاء (مؤهل)</th><th class="r">ما يوفره الاختيار</th></tr></thead>
+        <tbody>
+          <tr><td>صفر أو خسارة</td><td class="r">0</td><td class="r">0</td><td class="r">0 — لكن الخسارة تُهدر</td></tr>
+          <tr><td>300,000</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+          <tr><td>375,000</td><td class="r">0</td><td class="r">0</td><td class="r">0</td></tr>
+          <tr><td>610,000</td><td class="r">21,150</td><td class="r">0</td><td class="r">21,150</td></tr>
+          <tr><td>1,000,000</td><td class="r">56,250</td><td class="r">0</td><td class="r">56,250</td></tr>
+          <tr><td>2,500,000</td><td class="r">191,250</td><td class="r">0</td><td class="r">191,250</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="formula">ضريبة الشركات العادية = 9% × (الدخل الخاضع للضريبة − الخسائر المستخدمة − 375,000)، وبحد أدنى صفر
+الخسائر المستخدمة ≤ 75% × الدخل قبل الخصم
+الإعفاء (مختار ومؤهل) = صفر، وتُهدر خسارة الفترة والفوائد المرحّلة منها</div>
+
+    <h2>أربعة فخاخ تغيّر الإجابة</h2>
+    <h3>1. سنة الخسارة أسوأ سنة للاختيار</h3>
+    <p>الاختيار يجعل الدخل الخاضع للضريبة صفراً، والخسارة الضريبية دخل خاضع للضريبة سالب. ومثال الهيئة صريح: نشاط إيراداته 2,500,000 درهم وتكاليفه 3,500,000 درهم لديه خسارة 1,000,000 درهم؛ واختيار الإعفاء يعني عدم الإعلان عن الخسارة وعدم ترحيلها. والإعفاء لا يوفر شيئاً تلك السنة لأن سنة الخسارة لا تدفع ضريبة أصلاً، بل يكلف ما يصل إلى 9% من الخسارة لاحقاً، والخسارة تعوض 75% كحد أقصى من دخل أي فترة لاحقة.</p>
+    <h3>2. سقف الإيرادات باب في اتجاه واحد</h3>
+    <p>تجاوز 3,000,000 درهم في فترة واحدة ينهي الأهلية لتلك الفترة <b>ولكل فترة لاحقة</b> حتى لو انخفضت الإيرادات. والإيرادات دخل إجمالي لا ربح، وتشمل المتحصلات غير المتكررة مثل حصيلة بيع أصل. فالنشاط الذي إيراداته 2.9 مليون وبيع شاحنة أو ترخيصاً أو عقاراً قد يتجاوز السقف دون أن يربح درهماً إضافياً من العملاء. راقب الرقم قبل التصرف لا بعده.</p>
+    <h3>3. الحد الأدنى للمنطقة الحرة خمس فترات لا فترة واحدة</h3>
+    <p>يحتفظ الشخص المؤهل بسعر 0% فقط ما دامت الإيرادات غير المؤهلة لا تتجاوز الأقل بين 5% من إجمالي الإيرادات و5,000,000 درهم. وعند التجاوز لا يكون الكيان شخصاً مؤهلاً من بداية تلك الفترة ولأربع فترات تالية — دون تقسيم جزئي أو تناسب. ويخضع كل شيء للأسعار العادية بما فيه دخل كان سيعد مؤهلاً. وتحت 100,000,000 درهم من الإيرادات يكون فرع الـ5% هو الملزم دائماً، فشركة إيراداتها 20,000,000 درهم لديها هامش 1,000,000 درهم لا 5,000,000.</p>
+    <h3>4. لا يمكن الجمع بين الاثنين</h3>
+    <p>الإعفاء مغلق أمام الشخص المؤهل في المنطقة الحرة، وهو أيضاً لا يحصل على شريحة 375,000 درهم على دخله غير المؤهل: 9% من أول درهم. والمخرج هو الاختيار بموجب المادة 19 للخضوع للأسعار العادية، وهذا يعيد الإعفاء وخصم الخسائر والتجميع الضريبي — لكنه يلزم الكيان خمس فترات ضريبية. احسب الفترات الخمس قبل التوقيع، لأن نشاطاً خرج ثم جاءته سنة جيدة لا يستطيع العودة.</p>
+
+    <h2>أمثلة محسوبة</h2>
+    <div class="example-grid">
+      <div class="example">
+        <h4>شركة تجارية في دبي</h4>
+        <p>إيرادات 2,400,000 · دخل خاضع للضريبة 610,000 · بلا خسائر</p>
+        <p>بالأسعار العادية: 9% × (610,000 − 375,000) = <b>21,150 درهماً</b></p>
+        <p class="out">اختيار الإعفاء: صفر — توفير 21,150.</p>
+      </div>
+      <div class="example">
+        <h4>استشارات في سنة خسارة</h4>
+        <p>إيرادات 2,900,000 · خسارة 180,000 · تتوقع 700,000 العام القادم</p>
+        <p>الاختيار: صفر الآن والخسارة تذهب. عدم الاختيار: الخسارة تخفض دخل العام القادم وتوفر <b>16,200 درهم</b>.</p>
+        <p class="out">لا تختر — أعلن الخسارة بدلاً من ذلك.</p>
+      </div>
+      <div class="example">
+        <h4>شخص مؤهل قريب من الحد</h4>
+        <p>إيرادات 8,000,000 · إيرادات غير مؤهلة 600,000 · الحد 400,000 · دخل خاضع للضريبة 1,200,000 · دخل غير مؤهل 300,000</p>
+        <p>داخل الحد: 9% × 300,000 = <b>27,000 درهم</b> للفترة. وعند التجاوز: 0%/9% على 1,200,000 = <b>74,250 درهماً</b>، والتعرض نفسه لأربع فترات أخرى.</p>
+        <p class="out">خمس فترات: 135,000 مقابل 371,250 — التجاوز يكلف 236,250، والإيرادات فوق 3 ملايين تمنع إنقاذ الإعفاء.</p>
+      </div>
+    </div>
+
+    <h2 id="m-ae-calc-small-business-relief-calculator-ar-html-freezone">المنطقة الحرة: كيف يلزم الحد الأدنى فعلياً</h2>
+    <p>الحد هو <b>الأقل</b> بين رقمين، ومعظم الملاك يتذكرون الرقم الأكبر. سقف 5,000,000 درهم لا يلزم إلا بعد تجاوز الإيرادات 100,000,000 درهم؛ وتحته يكون 5% من الإيرادات هو الهامش الأصغر دائماً.</p>
+    <div class="tbl-wrap">
+      <table class="srctbl">
+        <thead><tr><th>إجمالي الإيرادات (أساس الاختبار)</th><th class="r">5% من الإيرادات</th><th class="r">السقف النقدي</th><th class="r">هامش الإيرادات غير المؤهلة</th></tr></thead>
+        <tbody>
+          <tr><td>10,000,000</td><td class="r">500,000</td><td class="r">5,000,000</td><td class="r">500,000</td></tr>
+          <tr><td>20,000,000</td><td class="r">1,000,000</td><td class="r">5,000,000</td><td class="r">1,000,000</td></tr>
+          <tr><td>100,000,000</td><td class="r">5,000,000</td><td class="r">5,000,000</td><td class="r">5,000,000</td></tr>
+          <tr><td>300,000,000</td><td class="r">15,000,000</td><td class="r">5,000,000</td><td class="r">5,000,000</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>ثلاثة أنواع من الإيرادات تخرج من البسط والمقام معاً: الإيرادات المتعلقة بمنشأة دائمة محلية أو أجنبية، وإيرادات العقارات في المنطقة الحرة التي ليست عقارات تجارية (أو التجارية المباعة أو المؤجرة لشخص خارج المنطقة الحرة)، وإيرادات الملكية الفكرية غير المؤهلة. وإخراجها يضيّق الهامش لا يوسعه.</p>
+    <p>وداخل الهامش تبقى الإيرادات غير المؤهلة <b>دخلاً مؤهلاً بسعر 0%</b>. وهذا هو الجزء غير البديهي: قليل من العمل غير الصحيح لا يكلف 9% — بل لا يكلف شيئاً ما دام تحت السقف. وفوق السقف تنقلب الفترة كلها إلى الأسعار العادية.</p>
+
+    <h2>قائمة تحقق قبل التقديم</h2>
+    <ol class="steps">
+      <li><b>ثبّت رقم الإيرادات.</b> الدخل الإجمالي وفق المعايير المحاسبية المطبقة وبالسعر المحايد، بما فيه بيع الأصول وكل أنشطة الشخص نفسه. قارنه بـ3,000,000 درهم وكل فترة سابقة منذ 1 يونيو 2023.</li>
+      <li><b>تأكد أنك شخص مقيم وغير مستثنى.</b> الشخص المؤهل في المنطقة الحرة وعضو المجموعة الكبيرة لا يختاران، أياً كانت الإيرادات.</li>
+      <li><b>افصل قرار الخسارة.</b> إذا كانت الفترة خسارة فلا تختر إلا إذا كنت متأكداً أن الخسارة لن تُستخدم أبداً. الخسارة تساوي ما يصل إلى 9% من قيمتها بحد 75%.</li>
+      <li><b>راجع صافي مصروف الفوائد.</b> الجزء الذي يزيد على حد 30% من الأرباح قبل الفوائد والضرائب يُرحَّل عادة، والإعفاء يهدره لتلك الفترة.</li>
+      <li><b>المنطقة الحرة: تابع الإيرادات غير المؤهلة شهرياً.</b> طلب واحد في ديسمبر قد يتجاوز الحد للفترة كلها ولأربع تالية.</li>
+      <li><b>ضع علامة الاختيار في الإقرار.</b> الإقرار مستحق خلال تسعة أشهر من نهاية الفترة، والإقرار المقدم دون الاختيار لا يُعاد فتحه.</li>
+      <li><b>احفظ الأدلة.</b> حسابات الإيرادات واختبار الفترات السابقة وسبب الاختيار أو عدمه مكانها الملف الضريبي.</li>
+      <li><b>سجّل 2029 في التقويم.</b> إذا لم يُمدد الإعفاء مرة أخرى فالفترة المنتهية في 31 ديسمبر 2029 هي الأخيرة، و2030 تحتاج خطة أخرى.</li>
+    </ol>
+
+    <h2 id="m-ae-calc-small-business-relief-calculator-ar-html-faq">أسئلة متكررة</h2>
+    <div class="faq">
+      <details><summary>هل الإعفاء الخاص بالأعمال الصغيرة متاح في 2026؟</summary><p>نعم، ولمدة ثلاث سنوات أطول مما تذكره معظم المقالات. القرار الوزاري رقم 131 لسنة 2026 الصادر في 29 يوليو 2026 استبدل البند 2 من المادة 2 من القرار رقم 73 لسنة 2023، فأصبح سقف 3,000,000 درهم ينطبق على الفترات المنتهية في 31 ديسمبر 2029 أو قبله. وأعلنت وزارة المالية التمديد في 7 أغسطس 2026، بينما دليل الهيئة لا يزال بصيغة 2026.</p></details>
+      <details><summary>ما اختبار الإيرادات؟</summary><p>ألا تتجاوز الإيرادات 3,000,000 درهم في الفترة وفي كل فترة سابقة منذ 1 يونيو 2023. الإيرادات هي الدخل الإجمالي وفق المعايير المحاسبية وبالسعر المحايد، لا الربح، وتشمل المتحصلات غير المتكررة مثل حصيلة بيع أصل. والاختبار في اتجاه واحد: بعد التجاوز لا يمكن اختيار الإعفاء في تلك الفترة ولا في أي فترة لاحقة حتى لو انخفضت الإيرادات.</p></details>
+      <details><summary>من لا يمكنه الاختيار؟</summary><p>الشخص المؤهل في المنطقة الحرة لأنه يدفع 0% على دخله المؤهل. والشركة المكونة في مجموعة متعددة الجنسيات تتجاوز إيراداتها الموحدة 3.15 مليار درهم وتقدم تقريراً قُطرياً. ويُطبق على هؤلاء الأسعار العادية أو ضريبة الحد الأدنى المحلية 15%.</p></details>
+      <details><summary>ماذا يتنازل عنه الاختيار؟</summary><p>في فترة الاختيار يُعد الشخص بلا دخل خاضع للضريبة ولا تنطبق الإعفاءات والخصومات الأخرى. الخسارة المتكبدة في تلك الفترة لا تُرحَّل، وكذلك صافي مصروف الفوائد. أما الخسائر والفوائد من فترات سابقة لم يُختر فيها الإعفاء فتبقى متاحة في الفترات اللاحقة التي لا يُختار فيها.</p></details>
+      <details><summary>هل تختار شركة خاسرة؟</summary><p>عادة لا. سنة الخسارة لا تدفع ضريبة، فالاختيار لا يوفر نقداً بينما تختفي الخسارة. والخسارة تساوي ما يصل إلى 9% من قيمتها بحد 75% من دخل الفترة اللاحقة قبل الخصم.</p></details>
+      <details><summary>كم تدفع شركة تتجاوز إيراداتها 3 ملايين؟</summary><p>الأسعار العادية: 0% حتى 375,000 درهم و9% على ما يزيد، بعد خصم الخسائر المرحّلة بحد 75%. دخل 1,000,000 درهم يدفع 9% من 625,000 أي 56,250 درهماً.</p></details>
+      <details><summary>هل يدفع الشخص الطبيعي ضريبة شركات؟</summary><p>على دخل النشاط فقط، وفقط إذا تجاوز إجمالي إيرادات النشاط في الدولة 1,000,000 درهم في السنة الميلادية. الأجور ودخل الاستثمار الشخصي والعقاري خارج النطاق ولا تُحتسب في الحد. ومن تتجاوز إيراداته المليون ولا تتجاوز 3 ملايين يمكنه اختيار الإعفاء.</p></details>
+      <details><summary>ما قاعدة الحد الأدنى للشخص المؤهل؟</summary><p>ألا تتجاوز الإيرادات غير المؤهلة الأقل بين 5% من الإجمالي و5,000,000 درهم. وتحت 100,000,000 درهم يكون فرع الـ5% هو الأقل دائماً. والتجاوز أو الخروج بموجب المادة 19 يعني عدم اعتبار الكيان شخصاً مؤهلاً من بداية الفترة ولأربع تالية.</p></details>
+      <details><summary>ما الضريبة على الدخل غير المؤهل؟</summary><p>9% من أول درهم، دون شريحة 375,000 درهم. وعند فقدان الصفة يخضع كامل الدخل للأسعار العادية لخمس فترات.</p></details>
+      <details><summary>متى يُقدم الإقرار ومتى يُختار الإعفاء؟</summary><p>خلال تسعة أشهر من نهاية الفترة، ويُختار الإعفاء داخل الإقرار لكل فترة. والشركة ذات السنة الميلادية تختار لعام 2026 قبل 30 سبتمبر 2027، والإقرار المقدم دون الاختيار لا يُعاد فتحه.</p></details>
+      <details><summary>هل تنطبق ضريبة الحد الأدنى 15% على الشركات الصغيرة؟</summary><p>لا. تنطبق على الشركات المكونة في مجموعات متعددة الجنسيات بإيرادات موحدة 750 مليون يورو أو أكثر، للسنوات المالية التي تبدأ في 1 يناير 2025 أو بعده. والمجموعة العاملة في الإمارات فقط خارج نطاقها أياً كان حجمها.</p></details>
+    </div>
+
+    <h2>المصادر</h2>
+    <table class="srctbl">
+      <thead><tr><th>البند</th><th>السند</th></tr></thead>
+      <tbody>
+        <tr><td>الأسعار 0% / 9% وشريحة 375,000</td><td>المرسوم بقانون اتحادي 47 لسنة 2022، المادة 3(1)؛ القرار الوزاري 116 لسنة 2022</td></tr>
+        <tr><td>سقف الإعفاء وشروطه</td><td>القرار الوزاري 73 لسنة 2023، المواد 2–6</td></tr>
+        <tr><td>تمديد الإعفاء حتى 31 ديسمبر 2029</td><td>القرار الوزاري 131 لسنة 2026 (29 يوليو 2026)؛ إعلان وزارة المالية 7 أغسطس 2026</td></tr>
+        <tr><td>دليل الهيئة عن الإعفاء</td><td>دليل الإعفاء الخاص بالأعمال الصغيرة (CTGSBR1) — نسخة أغسطس 2023 بصيغة 2026</td></tr>
+        <tr><td>أسعار الشخص المؤهل وفقدان الصفة</td><td>المرسوم 47 لسنة 2022، المواد 3(2) و18 و19؛ القرار الوزاري 100 لسنة 2023</td></tr>
+        <tr><td>الحد الأدنى 5% / 5,000,000 وخمس فترات</td><td>القرار الوزاري 265 لسنة 2023، المادتان 3 و5؛ القرار الوزاري 229 لسنة 2025</td></tr>
+        <tr><td>حد خصم الخسائر 75%</td><td>المرسوم 47 لسنة 2022، المادة 37</td></tr>
+        <tr><td>حد الشخص الطبيعي 1,000,000 درهم</td><td>المرسوم 47 لسنة 2022؛ نشرية المعلومات الضريبية الأساسية للهيئة</td></tr>
+        <tr><td>ضريبة الحد الأدنى 15% و750 مليون يورو</td><td>المرسوم بقانون اتحادي 60 لسنة 2023؛ القرار الوزاري 142 لسنة 2024</td></tr>
+        <tr><td>تقديم الإقرار خلال تسعة أشهر</td><td>المرسوم 47 لسنة 2022، المادة 53</td></tr>
+      </tbody>
+    </table>
+    <p class="small">هذه الصفحة تقدير مبني على التشريعات الإماراتية المنشورة ومواد الهيئة الاتحادية للضرائب التي تم التحقق منها في 3 ديسمبر 2026. وليست مشورة ضريبية أو قانونية؛ فصفة المنطقة الحرة والدخل المؤهل والمنشأة الدائمة تعتمد على وقائعك. تأكد من موقفك مع مستشار ضريبي إماراتي قبل التقديم.</p>
+  </section>
+</div>
+</details>
 </main>
 
 <footer class="site-footer">
