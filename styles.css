@@ -13,13 +13,21 @@
   --num:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,monospace;
 }
 @media (prefers-color-scheme: dark){
-  html{--bg:#0b1117;--bg-soft:#111a22;--card:#131d26;--card-2:#16222c;
+  html:root{--bg:#0b1117;--bg-soft:#111a22;--card:#131d26;--card-2:#16222c;
     --ink:#eef3f7;--ink-2:#c8d3dd;--sub:#93a2b0;--line:#22303c;--line-strong:#314456;
     --brand:#5fd0b0;--brand-dark:#3fb495;--brand-soft:#122a24;
     --accent:#eac26a;--accent-soft:#2c2414;
     --good:#4fd6ad;--good-soft:#0f2b25;--warn:#ff9a62;--warn-soft:#2c1b12;
     --shadow:0 1px 2px rgba(0,0,0,.4),0 14px 34px -22px #000;
     --shadow-lg:0 2px 8px rgba(0,0,0,.5),0 34px 70px -40px #000;}
+  /* 다크 팔레트의 밝은 --brand를 배경으로 쓰는 버튼·배지는 글자를 어둡게(대비 확보) */
+  .chip.chip.is-on,.chip.chip.is-on:hover{color:#08111c}
+  .brand-mark.brand-mark{color:#08111c}
+  .tabs.tabs button[aria-selected="true"]{color:#08111c}
+  .seg2.seg2 button[aria-pressed="true"]{color:#08111c}
+  body .rs-btn.rs-copy{color:#08111c}
+  body .rs-bar .rs-bar-cta,body .rs-bar .rs-bar-cta:hover{color:#08111c}
+  body .lang-switch a[aria-current="true"],body .lang-switch a[aria-current="true"]:hover{color:#08111c}
   .btn-primary{color:#08111c !important}
 }
 *{box-sizing:border-box}
